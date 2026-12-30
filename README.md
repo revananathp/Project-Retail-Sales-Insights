@@ -183,5 +183,3 @@ Through this project, I gained practical experience in:
 
 
 
-
-\<p align="center">   \<b>Built with Python, Statistics & Streamlit ❤️\</b> \</p>
