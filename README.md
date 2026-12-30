@@ -2,12 +2,6 @@
 
 # 📊 Sales Data Analysis for Retail Store
 
-### Turning Retail Sales Data into Meaningful Business Insights
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Statistics-Data%20Analysis-green](https://img.shields.io/badge/Statistics-Data%20Analysis-green)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" /> \</p>
-
----
-
 ## 📌 Project Overview
 
 This project focuses on analyzing retail store sales data using Python and statistical techniques.
